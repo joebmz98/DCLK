@@ -22,7 +22,7 @@ src/**/build/
 # ---------- KiCad ----------
 # Automatic project backups
 *-backups/
-production/backups/
+**/production/backups/
 
 # Per-user / cache / lock files
 *.kicad_prl
@@ -41,3 +41,9 @@ desktop.ini
 .vscode/
 .idea/
 *.swp
+
+# ---------- Photo editor catalog (assets/Images/DCLK) ----------
+# Thumbnail cache and runtime files; catalog.snap / *.json stay tracked
+*.lcthumb
+catalog.lock
+catalog.log
