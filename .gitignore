@@ -1,0 +1,49 @@
+# ==========================================================
+# DCLK — .gitignore
+# Firmware: Arduino IDE (STM32F411 BlackPill), src/ + legacy/
+# Hardware: KiCad project in build/DCLK-MIDI-Clock/
+# ==========================================================
+
+# ---------- Firmware ----------
+# Arduino "Export compiled binary" output inside the sketch folder.
+# Release .hex/.bin files are kept in legacy/vX.Y/ and stay tracked.
+src/**/build/
+
+# Generic compiler output
+*.o
+*.d
+*.elf
+*.map
+*.lst
+
+# PlatformIO (in case it's ever used)
+.pio/
+
+# ---------- KiCad ----------
+# Automatic project backups
+*-backups/
+**/production/backups/
+
+# Per-user / cache / lock files
+*.kicad_prl
+fp-info-cache
+*.lck
+_autosave-*
+\#auto_saved_files\#
+*.bak
+*-bak
+*~
+
+# ---------- Editors / OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# ---------- Photo editor catalog (assets/Images/DCLK) ----------
+# Thumbnail cache and runtime files; catalog.snap / *.json stay tracked
+*.lcthumb
+catalog.lock
+catalog.log
